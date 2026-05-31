@@ -1,0 +1,7 @@
+PROJECT_NAME           = "Programming Methods Homework"
+OUTPUT_LANGUAGE        = Russian
+INPUT                  = main.cpp generator.cpp
+RECURSIVE              = NO
+EXTRACT_ALL            = YES
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO

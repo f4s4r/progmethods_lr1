@@ -1,0 +1,400 @@
+Petrov Petr Alexeevich
+990510685918
+Saint Petersburg, Molodezhnaya street, house 22
+147262.30
+Petrov Sergey Nikitich
+528417284522
+Moscow, Lesnaya street, house 166
+270984.93
+Kuznetsov Viktor Viktorovich
+096305712793
+Rostov-on-Don, Mira street, house 178
+274924.46
+Vasiliev Dmitry Petrovich
+081026240715
+Samara, Molodezhnaya street, house 27
+473815.08
+Fedorov Oleg Olegovich
+437809212576
+Novosibirsk, Pushkina street, house 119
+259815.90
+Novikov Oleg Mikhailovich
+752688962980
+Voronezh, Gagarina street, house 104
+400179.00
+Morozov Mikhail Mikhailovich
+840040844768
+Novosibirsk, Pushkina street, house 11
+182107.80
+Smirnov Sergey Viktorovich
+255076225036
+Voronezh, Shkolnaya street, house 3
+414157.28
+Novikov Mikhail Viktorovich
+681231294860
+Novosibirsk, Pushkina street, house 164
+274406.40
+Vasiliev Viktor Nikitich
+968042239310
+Ekaterinburg, Gagarina street, house 93
+260978.24
+Novikov Viktor Alexeevich
+693302429074
+Samara, Sovetskaya street, house 79
+426677.64
+Novikov Sergey Petrovich
+916997269485
+Ekaterinburg, Sadovaya street, house 153
+134515.89
+Sidorov Andrey Olegovich
+602956536478
+Samara, Centralnaya street, house 178
+163227.17
+Smirnov Ivan Sergeevich
+347725491298
+Kazan, Sovetskaya street, house 88
+139697.00
+Novikov Mikhail Andreevich
+339351962398
+Voronezh, Gagarina street, house 175
+58226.16
+Vasiliev Ivan Andreevich
+001466009981
+Samara, Mira street, house 184
+403370.91
+Petrov Sergey Andreevich
+082828240562
+Voronezh, Lesnaya street, house 108
+80301.22
+Morozov Andrey Olegovich
+349347271460
+Ekaterinburg, Lenina street, house 92
+349819.76
+Novikov Oleg Petrovich
+619979617190
+Voronezh, Sadovaya street, house 62
+22276.26
+Kuznetsov Alexey Dmitrievich
+783545544430
+Kazan, Sadovaya street, house 11
+271589.67
+Smirnov Oleg Dmitrievich
+807698980580
+Moscow, Molodezhnaya street, house 6
+483241.34
+Novikov Ivan Ivanovich
+524716611378
+Samara, Sovetskaya street, house 95
+112976.48
+Kuznetsov Mikhail Petrovich
+777664809533
+Voronezh, Shkolnaya street, house 175
+5541.71
+Fedorov Viktor Nikitich
+049945101582
+Saint Petersburg, Centralnaya street, house 120
+122700.50
+Fedorov Mikhail Olegovich
+972414358288
+Voronezh, Molodezhnaya street, house 187
+167004.83
+Sidorov Petr Sergeevich
+234577477863
+Ekaterinburg, Pushkina street, house 193
+41173.56
+Kuznetsov Viktor Mikhailovich
+811077756879
+Nizhny Novgorod, Sovetskaya street, house 40
+52317.15
+Novikov Viktor Petrovich
+600340125343
+Nizhny Novgorod, Centralnaya street, house 178
+93492.02
+Sidorov Ivan Nikitich
+519637250722
+Perm, Centralnaya street, house 52
+430230.20
+Kuznetsov Ivan Petrovich
+559351490166
+Voronezh, Gagarina street, house 137
+421340.59
+Kuznetsov Oleg Sergeevich
+350008788695
+Perm, Gagarina street, house 54
+474985.54
+Kuznetsov Viktor Olegovich
+697909010860
+Novosibirsk, Centralnaya street, house 53
+174541.57
+Vasiliev Andrey Alexeevich
+467670328430
+Voronezh, Shkolnaya street, house 107
+87896.61
+Popov Ivan Nikitich
+278195212975
+Moscow, Lesnaya street, house 160
+402397.20
+Smirnov Mikhail Mikhailovich
+600504465695
+Novosibirsk, Mira street, house 68
+183755.72
+Ivanov Oleg Andreevich
+214911414663
+Perm, Sovetskaya street, house 111
+234501.17
+Kuznetsov Viktor Viktorovich
+487133747307
+Nizhny Novgorod, Sovetskaya street, house 136
+31147.33
+Kuznetsov Dmitry Olegovich
+536210074919
+Voronezh, Sovetskaya street, house 50
+76212.31
+Popov Ivan Nikitich
+636799340027
+Perm, Gagarina street, house 39
+192380.44
+Fedorov Alexey Viktorovich
+806828358080
+Moscow, Shkolnaya street, house 99
+277797.72
+Fedorov Ivan Ivanovich
+547186398873
+Nizhny Novgorod, Mira street, house 165
+213813.27
+Petrov Alexey Petrovich
+647842395059
+Samara, Sovetskaya street, house 20
+25610.86
+Smirnov Nikita Petrovich
+496748718709
+Novosibirsk, Lesnaya street, house 14
+152686.01
+Novikov Oleg Ivanovich
+251674776020
+Samara, Shkolnaya street, house 184
+303714.97
+Popov Andrey Nikitich
+243220656641
+Voronezh, Centralnaya street, house 134
+440670.98
+Vasiliev Andrey Olegovich
+046109221217
+Voronezh, Mira street, house 80
+300561.62
+Fedorov Dmitry Nikitich
+965673923125
+Novosibirsk, Sovetskaya street, house 161
+215786.66
+Vasiliev Viktor Andreevich
+507551076763
+Ekaterinburg, Lenina street, house 72
+454280.97
+Petrov Ivan Sergeevich
+655771819440
+Novosibirsk, Lenina street, house 1
+383339.50
+Smirnov Dmitry Dmitrievich
+096851998035
+Kazan, Lenina street, house 122
+284104.14
+Morozov Alexey Mikhailovich
+120987071786
+Perm, Sovetskaya street, house 179
+1403.63
+Ivanov Alexey Alexeevich
+423649354823
+Rostov-on-Don, Centralnaya street, house 174
+319400.79
+Novikov Nikita Andreevich
+057558082732
+Ekaterinburg, Sadovaya street, house 150
+487846.18
+Morozov Oleg Dmitrievich
+217264804140
+Voronezh, Lesnaya street, house 55
+374933.58
+Sidorov Alexey Andreevich
+245208425164
+Novosibirsk, Gagarina street, house 110
+362601.53
+Fedorov Viktor Ivanovich
+701300634615
+Kazan, Lenina street, house 176
+400000.70
+Morozov Viktor Sergeevich
+045247936630
+Samara, Lenina street, house 76
+200333.95
+Kuznetsov Sergey Viktorovich
+564952704364
+Ekaterinburg, Gagarina street, house 37
+479806.57
+Vasiliev Nikita Mikhailovich
+339941637358
+Voronezh, Sovetskaya street, house 185
+487846.96
+Sidorov Viktor Dmitrievich
+267906926800
+Rostov-on-Don, Sovetskaya street, house 54
+404381.75
+Sidorov Dmitry Mikhailovich
+954450715414
+Moscow, Molodezhnaya street, house 188
+471741.53
+Vasiliev Ivan Sergeevich
+804470483685
+Voronezh, Pushkina street, house 7
+74011.84
+Kuznetsov Sergey Ivanovich
+853556570437
+Novosibirsk, Shkolnaya street, house 183
+414438.76
+Novikov Alexey Sergeevich
+300929607369
+Perm, Gagarina street, house 62
+299861.13
+Sidorov Petr Dmitrievich
+125394471614
+Perm, Lenina street, house 111
+28679.68
+Vasiliev Petr Mikhailovich
+976402579829
+Ekaterinburg, Mira street, house 191
+140966.89
+Vasiliev Alexey Viktorovich
+684969828161
+Rostov-on-Don, Sadovaya street, house 178
+325847.12
+Novikov Oleg Nikitich
+637587673319
+Kazan, Mira street, house 148
+248857.39
+Fedorov Oleg Petrovich
+877214325555
+Rostov-on-Don, Mira street, house 24
+424214.42
+Novikov Mikhail Alexeevich
+280583008310
+Saint Petersburg, Pushkina street, house 198
+499573.40
+Smirnov Sergey Sergeevich
+849348547522
+Perm, Centralnaya street, house 45
+119748.11
+Kuznetsov Ivan Sergeevich
+290331952432
+Ekaterinburg, Lenina street, house 113
+161762.41
+Ivanov Viktor Ivanovich
+866027388091
+Perm, Lenina street, house 126
+44450.87
+Petrov Dmitry Mikhailovich
+734387254863
+Ekaterinburg, Molodezhnaya street, house 177
+417355.99
+Sidorov Petr Olegovich
+940054287135
+Rostov-on-Don, Sovetskaya street, house 120
+103236.31
+Kuznetsov Sergey Alexeevich
+141211144337
+Moscow, Mira street, house 156
+449495.51
+Vasiliev Dmitry Alexeevich
+573462611938
+Voronezh, Sadovaya street, house 15
+477755.39
+Sidorov Sergey Mikhailovich
+688924006277
+Kazan, Sovetskaya street, house 51
+221857.05
+Fedorov Mikhail Viktorovich
+618552231786
+Nizhny Novgorod, Molodezhnaya street, house 52
+282524.49
+Petrov Ivan Nikitich
+225365789867
+Voronezh, Sadovaya street, house 114
+23393.34
+Novikov Oleg Dmitrievich
+112582620161
+Voronezh, Gagarina street, house 51
+481157.03
+Ivanov Alexey Olegovich
+316307616598
+Novosibirsk, Mira street, house 147
+144647.73
+Ivanov Andrey Nikitich
+390555965988
+Ekaterinburg, Lenina street, house 47
+379148.07
+Petrov Mikhail Alexeevich
+708636586889
+Saint Petersburg, Centralnaya street, house 26
+348765.83
+Popov Viktor Alexeevich
+731170459564
+Moscow, Pushkina street, house 182
+231974.97
+Smirnov Mikhail Petrovich
+962723516367
+Perm, Shkolnaya street, house 198
+283058.66
+Novikov Ivan Ivanovich
+194805903536
+Nizhny Novgorod, Sadovaya street, house 109
+455907.71
+Smirnov Ivan Ivanovich
+062755279002
+Nizhny Novgorod, Lesnaya street, house 183
+27954.13
+Ivanov Oleg Nikitich
+194769640832
+Voronezh, Molodezhnaya street, house 50
+49598.45
+Petrov Petr Mikhailovich
+559281118502
+Nizhny Novgorod, Gagarina street, house 78
+448004.64
+Vasiliev Sergey Viktorovich
+944165548459
+Perm, Mira street, house 189
+484728.44
+Smirnov Petr Alexeevich
+471663484915
+Voronezh, Gagarina street, house 28
+472161.13
+Smirnov Dmitry Nikitich
+061072730057
+Novosibirsk, Lenina street, house 98
+354741.96
+Novikov Andrey Andreevich
+500718970402
+Voronezh, Mira street, house 59
+205439.63
+Sidorov Andrey Petrovich
+809161000871
+Moscow, Molodezhnaya street, house 81
+330866.53
+Ivanov Alexey Dmitrievich
+426037131389
+Perm, Centralnaya street, house 83
+36211.04
+Popov Petr Viktorovich
+146827191187
+Ekaterinburg, Gagarina street, house 124
+249926.02
+Fedorov Andrey Nikitich
+834153941795
+Nizhny Novgorod, Molodezhnaya street, house 47
+110297.07
+Popov Dmitry Mikhailovich
+870695487407
+Voronezh, Centralnaya street, house 165
+143491.87
+Petrov Mikhail Viktorovich
+875021089645
+Novosibirsk, Lenina street, house 94
+407677.64
